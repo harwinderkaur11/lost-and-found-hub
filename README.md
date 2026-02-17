@@ -10,12 +10,6 @@ A system to help users report and find lost items **easily**.
 ✅ Admin panel for moderation 
 
 
-## 👥 Meet Our Team  
-- 🖥️ **YB** - Frontend Developer & Team Leader 
-- 💾 **Kishna** - Frontend Dev & Tester 
-- 🎨 **Sarika** - Frontend developer
-- 🗄️ **Smriti** - Frontend developer
-- 📌 **Ayush** - Frontend developer  
 
 ---
 
@@ -44,11 +38,6 @@ A system to help users report and find lost items **easily**.
           <li>✅ Admin panel for moderation</li>
       </ul>
 
-      <h2>👥 Meet Our Team</h2>
-      <div style="background: #007bff; color: white; padding: 10px; margin: 5px; display: inline-block;">🖥️ YB - Frontend Developer</div>
-      <div style="background: #007bff; color: white; padding: 10px; margin: 5px; display: inline-block;">💾 Member 2 - Backend Developer</div>
-      <div style="background: #007bff; color: white; padding: 10px; margin: 5px; display: inline-block;">🎨 Member 3 - UI/UX Designer</div>
-      <div style="background: #007bff; color: white; padding: 10px; margin: 5px; display: inline-block;">🗄️ Member 4 - Database Manager</div>
-      <div style="background: #007bff; color: white; padding: 10px; margin: 5px; display: inline-block;">📌 Member 5 - Project Coordinator</div>
+      
   </body>
   </html>
