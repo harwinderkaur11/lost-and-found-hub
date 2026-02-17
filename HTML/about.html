@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Lost & Found</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  
+  <!-- External CSS -->
+  <link rel="stylesheet" href="../CSS/about.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Modern Sidebar -->
+        <aside class="sidebar ">
+            <div class="sidebar-header">
+                <a href="userprofile.html">
+                    <img id="sidebarProfileImage" 
+               class="profile-image profile-img"
+               src="" 
+               alt="User Profile">
+                </a>
+                <h3>John Doe</h3>
+                <p>Member since June 2023</p>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
+                    <li><a href="listings.html" class="active"><i class="fas fa-search"></i> Search Items</a></li>
+                    <li><a href="listings.html?filter=lost"><i class="fas fa-question-circle"></i> Lost Items</a></li>
+                    <li><a href="listings.html?filter=found"><i class="fas fa-check-circle"></i> Found Items</a></li>
+                    <li><a href="report.html"><i class="fas fa-flag"></i> Report Item</a></li>
+                    <li><a href="settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+                    <li><a href="userprofile.html"><i class="fas fa-user"></i> User Profile</a></li>
+                    <li class="active"><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                    <li ><a href="contact.html"><i class="fas fa-envelope"></i> Contact Us</a></li>
+                    <li><a href="../index.html" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="about-header">
+                <h1 class="about-title">About Our Lost & Found Platform</h1>
+                <p class="about-subtitle">
+                    Connecting lost items with their owners through community power and smart technology.
+                </p>
+            </header>
+
+            <!-- Our Mission -->
+            <section class="about-section animate__animated animate__fadeIn">
+                <h2 class="section-title"><i class="fas fa-bullseye"></i> Our Mission</h2>
+                <p class="mission-statement">
+                    We believe that losing personal items shouldn't mean losing them forever. Our platform was created to 
+                    revolutionize how lost items are returned to their owners by leveraging community networks and 
+                    intelligent matching algorithms. Every day, we help reunite people with their valued possessions, 
+                    one item at a time.
+                </p>
+            </section>
+
+            <!-- Our Story -->
+            <section class="about-section animate__animated animate__fadeIn">
+                <h2 class="section-title"><i class="fas fa-history"></i> Our Story</h2>
+                <p>
+                    Founded in 2023 after one of our team members lost (and fortunately found) an important family heirloom, 
+                    we set out to create a better solution for lost items. What began as a small university project has grown 
+                    into a trusted platform serving thousands of users nationwide.
+                </p>
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-number">10,000+</div>
+                        <div class="stat-label">Items Reunited</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Campuses Served</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">24h</div>
+                        <div class="stat-label">Average Return Time</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Our Team -->
+            <section class="about-section animate__animated animate__fadeIn">
+                <h2 class="section-title"><i class="fas fa-users"></i> Our Team</h2>
+                <p>
+                    We're a passionate group of technologists, designers, and community builders dedicated to making
+                    the world a little less lost.
+                </p>
+                <div class="team-grid">
+                    <article class="team-member">
+                        <div class="member-avatar">JD</div>
+                        <h3 class="member-name">John Doe</h3>
+                        <p class="member-role">Founder & CEO</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </article>
+                    <article class="team-member">
+                        <div class="member-avatar">SJ</div>
+                        <h3 class="member-name">Sarah Johnson</h3>
+                        <p class="member-role">Head of Product</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </article>
+                    <article class="team-member">
+                        <div class="member-avatar">MC</div>
+                        <h3 class="member-name">Michael Chen</h3>
+                        <p class="member-role">Lead Developer</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </article>
+                    <article class="team-member">
+                        <div class="member-avatar">EW</div>
+                        <h3 class="member-name">Emma Williams</h3>
+                        <p class="member-role">Community Manager</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </article>
+                    <article class="team-member">
+                        <div class="member-avatar">AR</div>
+                        <h3 class="member-name">Alex Rodriguez</h3>
+                        <p class="member-role">UX Designer</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-dribbble"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+      // Add smooth scrolling
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+          anchor.addEventListener('click', function (e) {
+              e.preventDefault();
+              document.querySelector(this.getAttribute('href')).scrollIntoView({
+                  behavior: 'smooth'
+              });
+          });
+      });
+  
+      // Logout button functionality with confirmation
+      document.getElementById('logoutBtn')?.addEventListener('click', function(e) {
+          e.preventDefault();
+          const confirmLogout = confirm('Are you sure you want to logout?');
+          
+          if (confirmLogout) {
+              // Redirect to landing page after confirmation
+              window.location.href = '../index.html'; // Redirect to login page
+          }
+          // If canceled, do nothing (stay on current page)
+      });
+  </script>
+<script src="../Js/profileimage.js"></script>
+</body>
+</html>
